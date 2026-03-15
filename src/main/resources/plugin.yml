@@ -1,0 +1,13 @@
+name: XuTpbluBorder
+version: '${project.version}'
+main: org.execution.xutpbluborder.XuTpbluBorder
+api-version: '1.17'
+commands:
+  xutpbluborder:
+    description: Главная команда плагина XuTpbluBorder
+    usage: /xutpbluborder set <радиус> [мир] [x] [z]
+    permission: xutpbluborder.admin
+permissions:
+  xutpbluborder.admin:
+    description: Полный доступ к плагину XuTpbluBorder
+    default: op
